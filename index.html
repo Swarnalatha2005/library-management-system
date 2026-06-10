@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Library System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<svg xmlns="http://www.w3.org/2000/svg" height="30" fill="currentColor" class="bi bi-book-half" viewBox="0 0 16 16">
+<path d="M8.5 2.687c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783"/>
+</svg>
+<h2 style="font-family:sans-serif;">Library</h2>
+<a href="./login.html"> Login  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-box-arrow-in-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M6 3.5a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-2a.5.5 0 0 0-1 0v2A1.5 1.5 0 0 0 6.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2h-8A1.5 1.5 0 0 0 5 3.5v2a.5.5 0 0 0 1 0z"/>
+  <path fill-rule="evenodd" d="M11.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H1.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z"/>
+</svg></a>
+<a href="./contact.html"> Contact Us <svg xmlns="http://www.w3.org/2000/svg"  height="16" fill="currentColor" class="bi bi-people-fill" viewBox="0 0 16 16">
+  <path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/>
+</svg></a>
+</nav>
+<div id="books">
+    <div class="inner-div">
+        <h2>Welcome to the Library Management System!</h2>
+        <p>The Library Management System is a simple full-stack web application designed to manage basic library operations such as adding books, 
+            viewing available books, borrowing books, and returning books. The system provides a user-friendly interface where users can interact with the 
+            library through a navigation bar containing different options.</p>
+            <div>
+        <button onclick="addBook()">Add Book</button>
+        <button onclick="showBooks()">Show Books</button>
+        <button onclick="borrowBook()">Borrow Book</button>
+        <button onclick="returnBook()">Return Book</button>
+        </div>
+    </div>
+
+</div>
+    <section class="popular">
+    <h2>Popular Books</h2>
+    <div class="popular-container">
+        <div class="book">
+            <h3>Java Programming</h3>
+            <p>Java is one of the most popular programming languages used for
+            building web applications, mobile apps, and enterprise software.</p>
+        </div>
+        <div class="book">
+            <h3>Let Us C</h3>
+            <p>A classic book for beginners to understand the fundamentals
+            of C programming and basic problem-solving concepts.</p>
+        </div>
+
+        <div class="book">
+            <h3>Python Basics</h3>
+            <p>Python is a beginner-friendly programming language widely
+            used in data science, automation, and web development.</p>
+        </div>
+
+        <div class="book">
+            <h3>Data Structures</h3>
+            <p>This book explains important data structures like arrays,
+            stacks, queues, and trees used in programming.</p>
+        </div>
+
+        <div class="book">
+            <h3>Web Development</h3>
+            <p>This book teaches HTML, CSS, and JavaScript which are the core
+            technologies used to build modern websites.</p>
+        </div>
+
+        <div class="book">
+            <h3>Database Systems</h3>
+            <p>Learn about databases, SQL queries, and how data is stored and
+            managed in applications.</p>
+        </div>
+
+    </div>
+
+    <button class="more-books" onclick="showBooks()">More Books</button>
+
+</section>
+<footer class="footer">
+    <p><strong>Library Management System</strong></p>
+    <p>
+        This website allows users to search for books, borrow them,
+        and return them easily through a simple digital library system.
+    </p>
+    <p>
+        Developed for learning purposes to demonstrate how a basic
+        library system can be managed online.
+    </p>
+    <p>
+        Contact: library@gmail.com | Phone: +91 9876543210
+    </p>
+    <p>© 2026 Library Management System</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
